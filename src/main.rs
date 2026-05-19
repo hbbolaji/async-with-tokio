@@ -1,4 +1,4 @@
-use std::{future::Future, thread, time::Duration};
+use std::{thread, time::Duration};
 
 use tokio::task;
 
